@@ -36,5 +36,8 @@ dependencies {
 }
 
 tasks.test {
-    useJUnitPlatform()
+    testLogging {
+        useJUnitPlatform()
+        logger.log(LogLevel.LIFECYCLE, "passed", "skipped");
+    }
 }
